@@ -1,0 +1,459 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+html{
+    font-size: 62.5%;
+
+}
+a{
+    color: inherit;
+}
+a:hover{
+    text-decoration: underline;
+}
+body{
+    text-align: center;
+}
+.header-content{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 1.6rem;
+    color: #333;
+    padding: 0 0.5rem;
+    margin: 1rem;
+    width: 100%;
+}
+.div-A{
+    position: fixed;
+    z-index: 2;
+    background-color: transparent;
+    padding: 1rem 0.01rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+}
+.div-A:hover{
+    background-color: #c1c1c1;
+}
+.A{
+    position: relative;
+    background-color: rgb(61, 173, 135);
+    color: white;
+    padding: 0.5rem 1rem;
+    margin: 0 0.7rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+    z-index: 1;
+    text-decoration: none;
+}
+.noghte-img{
+    background: white;
+    padding: 0.1rem 0.4rem;
+    margin: 0 0.7rem 0 4.8rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+}
+.noghte-img:hover{
+    background-color: #c1c1c1;
+}
+.header-text{
+    font-size: 1.6rem;
+    color: #333;
+    margin-left: 0.5rem;
+    font-weight: 500;
+}
+.header-text1{
+    margin: 0 0.5rem;
+}
+.header-text2{
+    margin: 0 0.5rem;
+}
+.Google-img{
+    padding: 9rem 0.4rem 1rem;
+}
+.Search-box-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 20vh;
+}
+.Search-box{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border: 0.2rem solid #cecece;
+    padding: 0.5rem 1rem;
+    width: 35%;
+    border-radius: 35px;
+    box-shadow: 1px 5px 10px 0px rgba(25, 25, 25 , 0.2);
+}
+.search-img{
+    position: relative;
+    display: flex;
+    justify-content: end;
+    transform: translate(3rem, 0);
+    z-index: 5;
+}
+.search{
+    border-radius: 50%;
+    cursor: pointer;
+}
+.textbox{
+    text-align: end;
+    width: 30rem;
+    height: auto;
+    font-size: x-large;
+}
+/* .Search-Camera{
+    
+} */
+/* .Search-Mic{
+    left: -2rem;
+} */
+.Google-btn{
+    width: 100%;
+    height: 10vh;
+    font-size: 1rem;
+}
+.btn{
+    display: inline-block;
+    margin: 0.4rem 1.5rem;
+    padding: 1rem 3rem;
+    border-radius: 5px;
+}
+.btn:hover{
+    border: 1px solid #c1c1c1;
+}
+.text{
+    font-size: 13px;
+}
+.text span{
+    font-size: 15px;
+    font-weight: 500;
+    color: #2e0ec0;
+}
+.text span:hover{
+    text-decoration: underline;
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 8vh;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-content{
+    font-size: 1.7rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 1rem 0 1rem;
+}
+.footer-content a{
+    margin: 0 1.5rem 0;
+}
+.footer-content .center{
+    margin-right: 75rem;
+}
+/* Responsive */
+@media(max-width:1472px){
+    .search-img{
+        transform: translate(2rem, 0);
+        }
+    .Google-btn{
+        width: 100%;
+        height: 10vh;
+        font-size: 1.5rem;
+        }
+    .btn{
+        display: inline-block;
+        margin: 0.2rem 1.2rem;
+        padding: 1.2rem 3.5rem;
+        border-radius: 5px;
+        }
+}
+
+@media(max-width:1456px){
+    .search-img{
+        transform: translate(1rem, 0);
+        }
+    .Google-btn{
+        width: 100%;
+        height: 10vh;
+        font-size: 2rem;
+        }
+    .btn{
+        display: inline-block;
+        margin: 0.1rem 1rem;
+        padding: 1.5rem 4rem;
+        border-radius: 5px;
+        }
+    }
+    @media(max-width:1419px){
+        .header-text{
+        font-size: 2rem;
+        color: #333;
+        margin-left: 0.5rem;
+        font-weight: 500;
+    }
+    .header-text1{
+        margin: 0 1rem;
+    }
+    .header-text2{
+        margin: 0 1rem;
+    }
+    .div-A{
+    position: fixed;
+    z-index: 2;
+    background-color: transparent;
+    padding: 1.2rem 0.08rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+    }
+    .A{
+        position: relative;
+        background-color: rgb(61, 173, 135);
+        color: white;
+        padding: 0.7rem 1.2rem;
+        margin: 0 0.9rem;
+        border-radius: 50%;
+        transition: 0.5s ease;
+        z-index: 1;
+        text-decoration: none;
+        }
+    .Search-box{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        border: 0.2rem solid #cecece;
+        padding: 0.5rem 1rem;
+        width: 50%;
+        border-radius: 35px;
+        }
+        .textbox{
+        text-align: end;
+        width: 47rem;
+        height: auto;
+        font-size: x-large;
+    }
+    .search-img{
+        transform: translate(3rem, 0);
+        }
+    .Google-btn{
+        width: 100%;
+        height: 10vh;
+        font-size: 3rem;
+        }
+    .btn{
+        display: inline-block;
+        margin: 0.1rem 1rem;
+        padding: 2rem 5rem;
+        border-radius: 5px;
+        font-size: 2rem;
+        }
+    .text{
+        font-size: 17px;
+        }
+        .footer-content{
+            font-size: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 0 1rem 0 1rem;
+        }
+        .footer-content a{
+            margin: 0 1.5rem 0;
+        }
+        .footer-content .center{
+            margin-right: 65rem;
+        }
+    }
+
+    @media(max-width:1371px){
+        .header-text{
+        font-size: 2.2rem;
+        color: #333;
+        margin-left: 0.5rem;
+        font-weight: 600;
+    }
+    .header-text1{
+        margin: 0 1.5rem;
+    }
+    .header-text2{
+        margin: 0 1.5rem;
+    }
+    .div-A{
+    position: fixed;
+    z-index: 2;
+    background-color: transparent;
+    padding: 1.5rem 0.1rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+    }
+    .div-A:hover{
+        background-color: #c1c1c1;
+    }
+    .A{
+        position: relative;
+        background-color: rgb(61, 173, 135);
+        color: white;
+        padding: 0.9rem 1.4rem;
+        margin: 0 1rem;
+        border-radius: 50%;
+        transition: 0.5s ease;
+        z-index: 1;
+        text-decoration: none;
+        }
+        .noghte-img{
+    background: white;
+    padding: 0.1rem 0.4rem;
+    margin: 0 0.7rem 0 6rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+    }
+    .Search-box{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        border: 0.2rem solid #cecece;
+        padding: 0.5rem 1rem;
+        width: 50%;
+        border-radius: 35px;
+        }
+        .textbox{
+        text-align: end;
+        width: 20rem;
+        height: auto;
+        font-size: x-large;
+    }
+    .search-img{
+        position: unset;
+        transform: translateX(-15rem);
+        }
+    .Google-btn{
+        width: 100%;
+        height: 10vh;
+        font-size: 3rem;
+        }
+    .btn{
+        display: inline-block;
+        margin: 0.1rem 1rem;
+        padding: 2rem 5rem;
+        border-radius: 5px;
+        font-size: 2rem;
+        }
+    .text{
+        font-size: 20px;
+        }
+        .footer-content{
+            font-size: 2.1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 0 1rem 0 1rem;
+        }
+        .footer-content a{
+            margin: 0 1.5rem 0;
+        }
+        .footer-content .center{
+            margin-right: 60rem;
+        }
+    }
+
+    @media(max-width:1371px){
+        .header-text{
+        font-size: 2.3rem;
+        color: #333;
+        margin-left: 0.5rem;
+        font-weight: 600;
+    }
+    .header-text1{
+        margin: 0 1.6rem;
+    }
+    .header-text2{
+        margin: 0 1.6rem;
+    }
+    .div-A{
+    position: fixed;
+    z-index: 2;
+    background-color: transparent;
+    padding: 1.6rem 0.15rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+    }
+    .div-A:hover{
+        background-color: #c1c1c1;
+    }
+    .A{
+        position: relative;
+        background-color: rgb(61, 173, 135);
+        color: white;
+        padding: 1rem 1.5rem;
+        margin: 0 1rem;
+        border-radius: 50%;
+        transition: 0.5s ease;
+        z-index: 1;
+        text-decoration: none;
+        }
+        .noghte-img{
+    background: white;
+    padding: 0.3rem 0.6rem;
+    margin: 0 0.7rem 0 6.2rem;
+    border-radius: 50%;
+    transition: 0.5s ease;
+    }
+    .Search-box{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        border: 0.2rem solid #cecece;
+        padding: 0.5rem 1rem;
+        width: 50%;
+        border-radius: 35px;
+        }
+    .search-img{
+        transform: translate(16.5rem, 0);
+        }
+    .Google-btn{
+        width: 100%;
+        height: 10vh;
+        font-size: 3rem;
+        }
+    .btn{
+        display: inline-block;
+        margin: 0.1rem 1rem;
+        padding: 2rem 5rem;
+        border-radius: 5px;
+        font-size: 2rem;
+        }
+    .text{
+        font-size: 20px;
+        }
+        .footer-content{
+            font-size: 2.1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 0 1rem 0 1rem;
+        }
+        .footer-content a{
+            margin: 0 1.5rem 0;
+        }
+        .footer-content .center{
+            margin-right: 60rem;
+        }
+    }
+    /* End Responsive */
